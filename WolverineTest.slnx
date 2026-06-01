@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/config/">
+    <File Path=".repomixignore" />
+  </Folder>
+  <Folder Name="/src/">
+    <Project Path="WolverineTest.Api/WolverineTest.Api.csproj" />
+  </Folder>
+</Solution>

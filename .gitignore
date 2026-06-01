@@ -1,0 +1,6 @@
+*repomix*
+*DotSettings.user
+
+/.idea
+**/obj/**
+**/bin/**
